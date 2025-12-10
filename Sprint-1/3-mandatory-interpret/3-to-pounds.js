@@ -4,18 +4,21 @@ const penceStringWithoutTrailingP = penceString.substring(
   0,
   penceString.length - 1
 );
-
-const paddedPenceNumberString = penceStringWithoutTrailingP.padStart(3, "0");
+// selects all characters except the last one (the "p")
+const paddedPenceNumberString = penceStringWithoutTrailingP.padStart(3, "0"); 
+// ensures at least 3 characters, adding leading zeros if necessary
 const pounds = paddedPenceNumberString.substring(
   0,
   paddedPenceNumberString.length - 2
 );
+// select the first letter until the last 2 letters
 
 const pence = paddedPenceNumberString
   .substring(paddedPenceNumberString.length - 2)
   .padEnd(2, "0");
-
+// select the last 2 letters and ensure it has 2 characters by adding trailing zero if necessary
 console.log(`£${pounds}.${pence}`);
+// outputs the price in pounds format
 
 // This program takes a string representing a price in pence
 // The program then builds up a string representing the price in pounds
