@@ -11,8 +11,9 @@ In the Chrome console,
 invoke the function `alert` with an input string of `"Hello world!"`;
 
 What effect does calling the `alert` function have?
+ A popup window appears in the browser with the message:Hello world!
 
 Now try invoking the function `prompt` with a string input of `"What is your name?"` - store the return value of your call to `prompt` in an variable called `myName`.
 
-What effect does calling the `prompt` function have?
-What is the return value of `prompt`?
+What effect does calling the `prompt` function have? A popup window appears in the browser with the message:What is your name?  and with a column for input.
+What is the return value of `prompt`? the input the user writes
