@@ -1,13 +1,18 @@
 // Predict and explain first...
-//  =============> write your prediction here
+//  =============> It returns an error because the variable str is declared twice in the function scope.
 
 // call the function capitalise with a string input
 // interpret the error message and figure out why an error is occurring
+      // the error occurred in line 8 and it is a SyntaxError: Identifier 'str' has already been declared.
+// function capitalise(str) {
+  // let str = `${str[0].toUpperCase()}${str.slice(1)}`;
+  // return str;
+// }
 
+// =============> a function parameter is itself also a variable declaration.
+// =============> 
 function capitalise(str) {
-  let str = `${str[0].toUpperCase()}${str.slice(1)}`;
+  str = `${str[0].toUpperCase()}${str.slice(1)}`;
   return str;
 }
-
-// =============> write your explanation here
-// =============> write your new code here
+console.log(capitalise("hello")); // expected output: "Hello"
